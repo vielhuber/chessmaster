@@ -6,14 +6,14 @@
         "prod": "node scripts/build.mjs"
     },
     "devDependencies": {
-        "@prettier/plugin-php": "^0.25.0",
-        "chart.js": "^4.5.1",
+        "@prettier/plugin-php": "^0.26.0",
+        "chart.js": "^4.6.1",
         "chess.js": "^1.4.0",
-        "prettier": "^3.9.9",
-        "stockfish": "^19.0.0"
+        "prettier": "^3.9.10",
+        "stockfish": "19.0.0"
     },
     "allowScripts": {
         "stockfish": false
     },
-    "version": "1.0.4"
+    "version": "1.0.5"
 }
