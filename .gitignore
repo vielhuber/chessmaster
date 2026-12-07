@@ -16,3 +16,4 @@
 /_public/assets/sources
 desktop.ini
 .DS_Store
+/package-lock.json
