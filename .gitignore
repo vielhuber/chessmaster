@@ -7,7 +7,6 @@
 /.phpunit.cache
 /node_modules
 /vendor
-/composer.lock
 /_public/assets/chart.umd.min.js
 /_public/assets/chess.js
 /_public/assets/stockfish-18-lite-single.js
@@ -16,4 +15,3 @@
 /_public/assets/sources
 desktop.ini
 .DS_Store
-/package-lock.json
